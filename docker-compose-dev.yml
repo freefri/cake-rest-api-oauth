@@ -17,7 +17,7 @@ services:
     extra_hosts:
       - "host.docker.internal:host-gateway"
   memcached:
-      image: docker.io/bitnami/memcached:1.6.9-debian-10-r194
+      image: docker.io/memcached:1.6.39
       #ports:
       #  - '11211:11211'
   mysql:
