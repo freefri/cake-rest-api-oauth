@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "18d7b7bbf46a6722e5491f56d48879a4",
+    "content-hash": "b7fea3b99db7afee450914c6485d799e",
     "packages": [
         {
             "name": "bshaffer/oauth2-server-php",
@@ -3895,16 +3895,16 @@
         },
         {
             "name": "freefri/cake-rest-api-fake-app",
-            "version": "0.3.5",
+            "version": "0.3.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/freefri/cake-rest-api-fake-app.git",
-                "reference": "40d6a211c71ff984396ec43acc8d42cb1e177a20"
+                "reference": "046bd686f0d35b16d6b4bea3c4f1e84212780aa2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/freefri/cake-rest-api-fake-app/zipball/40d6a211c71ff984396ec43acc8d42cb1e177a20",
-                "reference": "40d6a211c71ff984396ec43acc8d42cb1e177a20",
+                "url": "https://api.github.com/repos/freefri/cake-rest-api-fake-app/zipball/046bd686f0d35b16d6b4bea3c4f1e84212780aa2",
+                "reference": "046bd686f0d35b16d6b4bea3c4f1e84212780aa2",
                 "shasum": ""
             },
             "require": {
@@ -3928,9 +3928,9 @@
             "description": "Companion fake app for freefri/cake-rest-api",
             "support": {
                 "issues": "https://github.com/freefri/cake-rest-api-fake-app/issues",
-                "source": "https://github.com/freefri/cake-rest-api-fake-app/tree/0.3.5"
+                "source": "https://github.com/freefri/cake-rest-api-fake-app/tree/0.3.6"
             },
-            "time": "2026-08-03T15:46:24+00:00"
+            "time": "2026-08-18T12:54:30+00:00"
         },
         {
             "name": "myclabs/deep-copy",
