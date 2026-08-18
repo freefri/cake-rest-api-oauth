@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a1d2054ddea2fa4d625f102ac4891eb0",
+    "content-hash": "18d7b7bbf46a6722e5491f56d48879a4",
     "packages": [
         {
             "name": "bshaffer/oauth2-server-php",
