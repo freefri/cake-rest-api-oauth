@@ -35,6 +35,7 @@ class AuthorizationCodeGrantPkceFlowExternalTest extends TestCase
 
     public function testAuthorizationCodePkceFlow_withExternalOauth()
     {
+        $this->markTestSkipped('do not test external endpoint');
         $data = [
             'grant_type' => 'authorization_code',
             'client_id' => 'cognito_client_id',
@@ -73,6 +74,7 @@ class AuthorizationCodeGrantPkceFlowExternalTest extends TestCase
 
     public function testDecodeAndVerifyJWT()
     {
+        $this->markTestSkipped('do not test external endpoint');
         $idToken = 'eyJraWQiOiJva3FjNFU2Y21HTk4wNDRNN0tKeDdNOFo1aFNpVWxtbkMxbWtxd3RjWlBFPSIsImFsZyI6IlJTMjU2In0.eyJhdF9oYXNoIjoidEdCU19VTThzS1JFS1VaWno1U010ZyIsInN1YiI6IjczNjQ5ODcyLWUwYTEtNzAyNy1kZDJjLTBjYmYwY2MxNTUyNSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJpc3MiOiJodHRwczpcL1wvY29nbml0by1pZHAuZXUtY2VudHJhbC0xLmFtYXpvbmF3cy5jb21cL2V1LWNlbnRyYWwtMV9xbEdHd3B1ZFkiLCJjb2duaXRvOnVzZXJuYW1lIjoiNzM2NDk4NzItZTBhMS03MDI3LWRkMmMtMGNiZjBjYzE1NTI1Iiwib3JpZ2luX2p0aSI6ImE4ZjNkYjQ4LTM0YWItNGE4YS05YjkxLWEzYTYwNTZjMGQ5MSIsImF1ZCI6ImcyYmI3Y2NsaTF0MTk0OWJpbzRwMm5lbHAiLCJ0b2tlbl91c2UiOiJpZCIsImF1dGhfdGltZSI6MTczNTMwMzI3OSwiZXhwIjoxNzM1MzA2ODc5LCJpYXQiOjE3MzUzMDMyNzksImp0aSI6ImJmMWUyNzI4LTc3YmMtNDNjZi1iMDkzLTIxMzg3Njg4ODc5YyIsImVtYWlsIjoiYWRyaW9yZXBsYXlAZnJlZWZyaS5lcyJ9.gcnWxlp1R0-XbF69PVn-nL3iYVHVG_jW2z24zrL0QXiNzldRUFIULcMPCWMmAldjrZGccenNbrlthiPFU93330QSRPlt2yrrx7xabsxNvs6267xvMEkCJEamRFjJQ-nxXmiUBHUBdEC3iHsxZwbdBZnDY0vGSNWTb6Qo1R3KaoGYXtNcFKejbMs0RBalYlbd2KOsnWwi8majLsVe46uemOxXRvOptdlMb81nqizMhOZiMjOG8fKDSvQmGKQyDpqWEAqF6gelsVRvX9HY9NIhFBl7ZK9rI00syKFWmbSFd9RiQEPBr51cBs3dlmDRIfif1hjlj5Kf4RUiZrNCyvwpMA';
         $AuthorizationFlow = new AuthorizationCodeGrantPkceFlowExternal(OauthAccessTokensTable::load(), UsersTable::load());
         $this->expectExceptionMessage('Expired token');
