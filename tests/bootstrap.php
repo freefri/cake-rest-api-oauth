@@ -123,6 +123,7 @@ Log::setConfig([
     ],
 ]);
 
+Configure::write('MainPlugin.name', 'RestOauth');
 Plugin::getCollection()->add(new \RestOauth\RestOauthPlugin());
 \RestApi\Lib\RestMigrator::runAll([
     [],
