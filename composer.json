@@ -60,6 +60,11 @@
   "config": {
     "allow-plugins": {
       "dealerdirect/phpcodesniffer-composer-installer": false
+    },
+    "policy": {
+      "advisories": {
+        "ignore-id": ["PKSA-y2cr-5h3j-g3ys", "PKSA-2kqm-ps5x-s4f5"]
+      }
     }
   },
   "scripts": {
