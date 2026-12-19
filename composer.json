@@ -31,7 +31,7 @@
     "ext-json": "*",
     "cakephp/cakephp": "^5.3.6",
     "cakephp/migrations": "^5.0",
-    "robmorgan/phinx": "0.16.10",
+    "robmorgan/phinx": "^0.16.10",
     "firebase/php-jwt": "5.*",
     "freefri/cake-rest-api": ">=0.7.15",
     "eduplex-api/cake-api-swagger": "^0.3",
